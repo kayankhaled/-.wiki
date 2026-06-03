@@ -41,17 +41,3 @@ https://ganetelmamlkka.com/pest-control-rabigh/
 https://ganetelmamlkka.com/steam-cleaning-rabigh/
 [شركة تنظيف مكيفات برابغ](https://ganetelmamlkka.com/ac-cleaning-rabigh/)
 https://ganetelmamlkka.com/ac-cleaning-rabigh/
-[الوسام للأثاث المستعمل بمكة](https://uesdwessam.com/) :
-https://uesdwessam.com/
-[شراء اثاث مستعمل بمكة](https://uesdwessam.com/%D8%B4%D8%B1%D8%A7%D8%A1-%D8%A7%D8%AB%D8%A7%D8%AB-%D9%85%D8%B3%D8%AA%D8%B9%D9%85%D9%84-%D8%A8%D9%85%D9%83%D8%A9/) :
-https://uesdwessam.com/%D8%B4%D8%B1%D8%A7%D8%A1-%D8%A7%D8%AB%D8%A7%D8%AB-%D9%85%D8%B3%D8%AA%D8%B9%D9%85%D9%84-%D8%A8%D9%85%D9%83%D8%A9/
-[شراء مكيفات مستعملة بمكة](https://uesdwessam.com/%D8%B4%D8%B1%D8%A7%D8%A1-%D9%85%D9%83%D9%8A%D9%81%D8%A7%D8%AA-%D9%85%D8%B3%D8%AA%D8%B9%D9%85%D9%84%D8%A9-%D8%A8%D9%85%D9%83%D8%A9/) :
-https://uesdwessam.com/%D8%B4%D8%B1%D8%A7%D8%A1-%D9%85%D9%83%D9%8A%D9%81%D8%A7%D8%AA-%D9%85%D8%B3%D8%AA%D8%B9%D9%85%D9%84%D8%A9-%D8%A8%D9%85%D9%83%D8%A9/
-[شراء سكراب بمكة](https://uesdwessam.com/%D8%B4%D8%B1%D8%A7%D8%A1-%D8%B3%D9%83%D8%B1%D8%A7%D8%A8-%D8%A8%D9%85%D9%83%D8%A9/) :
-https://uesdwessam.com/%D8%B4%D8%B1%D8%A7%D8%A1-%D8%B3%D9%83%D8%B1%D8%A7%D8%A8-%D8%A8%D9%85%D9%83%D8%A9/
-[buy used furniture makkah](https://uesdwessam.com/buy-used-furniture-makkah/)
-https://uesdwessam.com/buy-used-furniture-makkah/
-[buy used ac makkah](https://uesdwessam.com/buy-used-ac-makkah/)
-https://uesdwessam.com/buy-used-ac-makkah/
-[buy scrap makkah](https://uesdwessam.com/buy-scrap-makkah/)
-https://uesdwessam.com/buy-scrap-makkah/
