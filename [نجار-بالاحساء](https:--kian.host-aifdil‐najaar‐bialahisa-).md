@@ -11,7 +11,9 @@ https://kian.host/physics-teacher-in-jeddah/
 [مدرس قدرات بجدة](https://kian.host/quantitative-reasoning-teacher-in-jeddah/)
 https://kian.host/quantitative-reasoning-teacher-in-jeddah/
 [معلم تحفيظ قرأن كريم بمكة](https://kian.host/holy-quran-memorizer/)
-https://kian.host/holy-quran-memorizer/[معلم تركيب بلاط بجدة](https://kian.host/tile-teacher-in-jeddah/):
+https://kian.host/holy-quran-memorizer/
+
+[معلم تركيب بلاط بجدة](https://kian.host/tile-teacher-in-jeddah/):
 https://kian.host/tile-teacher-in-jeddah/
 [معلم تركيب بلاط بمكة](https://kian.host/tile-teacher-in-mecca/)
 https://kian.host/tile-teacher-in-mecca/
@@ -35,6 +37,7 @@ https://kian.host/tile-teacher-in-al-qatief/
 https://kian.host/tile-teacher-in-al-khber/
 [معلم بلاط بالرياض](https://kian.host/tile-teacher-in-riyadh/)
 https://kian.host/tile-teacher-in-riyadh/
+
 [نجار فك وتركيب بمكة](https://kian.host/assembly-of-bedrooms-in-mecca/)
 https://kian.host/assembly-of-bedrooms-in-mecca/
 [نجار بالقطيف](https://kian.host/najjar-qatif/)
