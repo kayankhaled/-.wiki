@@ -24,7 +24,6 @@ https://kh5stars.com/residential-electrician-in-taif/
 https://kh5stars.com/residential-electrician-in-abha/
 [كهربائي منازل بجدة](https://kh5stars.com/electrician-in-jaddeh/)
 https://kh5stars.com/electrician-in-jaddeh/
-
 [شركة لحام خزانات الفيبر جلاس بجدة](https://kh5stars.com/fiberglass-tank-welding-in-jaddeh/)
 https://kh5stars.com/fiberglass-tank-welding-in-jaddeh/
 [لحام خزانات الفيبر جلاس بالطائف](https://kh5stars.com/fiberglass-tank-welding-in-taif/)
