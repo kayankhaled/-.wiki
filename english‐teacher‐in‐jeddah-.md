@@ -12,7 +12,6 @@ https://kian.host/physics-teacher-in-jeddah/
 https://kian.host/quantitative-reasoning-teacher-in-jeddah/
 [معلم تحفيظ قرأن كريم بمكة](https://kian.host/holy-quran-memorizer/)
 https://kian.host/holy-quran-memorizer/
-
 [معلم تركيب بلاط بجدة](https://kian.host/tile-teacher-in-jeddah/):
 https://kian.host/tile-teacher-in-jeddah/
 [معلم تركيب بلاط بمكة](https://kian.host/tile-teacher-in-mecca/)
